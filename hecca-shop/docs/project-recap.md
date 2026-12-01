@@ -79,6 +79,11 @@ Comprehensive record of everything built so far. Last updated: 2026-10-31.
 - Footer credit line for Matthias Groeneveld (Pixabay video).
 - Halo-only poster simplification (empty ring vs. bare field) — undecided.
 
+## Vendor naming convention (remember)
+- Product vendor is always **HECCA** (all caps), never "Hecka" or "HECCA Shop".
+- When importing marketplace stock (Mercari/Depay), vendor must be set to "HECCA", not "Unbranded" — earlier imports used "Unbranded" incorrectly and were corrected on the shorts products (10 products: all shorts + Zenana skirt).
+- If a script says "Unbranded" for imported stock, override it to "HECCA".
+
 ## Key files
 - `hecca-shop/theme/hecca.css` — source-of-truth storefront stylesheet
 - `hecca-shop/theme/README.md` — install/update walkthrough
